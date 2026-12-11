@@ -1,4 +1,3 @@
-
 # Data Analytics Portfolio
 
 Welcome to my Data Analytics Portfolio.
@@ -45,6 +44,7 @@ Analyze mortgage application pipeline performance, funding activity, lender volu
 - Loan Purpose and Loan Type Analysis
 - Loan Officer Performance
 - Loan Processor Status Analysis
+- Average Funding Turnaround Analysis
 
 ### Key Performance Indicators
 
@@ -54,6 +54,7 @@ Analyze mortgage application pipeline performance, funding activity, lender volu
 | Funded Applications | 2,398 |
 | Funding Rate | 47.96% |
 | Total Funded Loan Amount | $1,148.38M |
+| Average Days to Fund | 32 days |
 
 ### Excel Technical Skills Demonstrated
 
@@ -64,10 +65,21 @@ Analyze mortgage application pipeline performance, funding activity, lender volu
 - KPI calculations
 - Data validation
 - Date grouping and analysis
-- Executive Dashboard Development
+- Executive dashboard development
+
+### Power BI Technical Skills Demonstrated
+
+- Power Query data transformation
+- DAX measures and KPI development
+- Interactive dashboard design
+- Report-page tooltips
+- Drill-through analysis
+- Interactive slicers and filtering
+- Lender and operational performance analysis
 
 ### Project Deliverables
 
+**Microsoft Excel**
 - Interactive Executive Dashboard
 - Supporting Analytical Reports
 - Monthly Application and Funding Analysis
@@ -76,13 +88,27 @@ Analyze mortgage application pipeline performance, funding activity, lender volu
 - Lookup Function Demonstrations
 - Project Documentation
 
-**Project Documentation:** [View Project README](./Mortgage_Loan_Pipeline_Analysis/README.md)
+[View Excel Project Files](Mortgage_Loan_Pipeline_Analysis/Excel/)
 
-**Excel Workbook:** [View Excel Analysis](./Mortgage_Loan_Pipeline_Analysis/Mortgage_Loan_Pipeline_Analysis.xlsx)
+[View Excel Workbook](Mortgage_Loan_Pipeline_Analysis/Excel/Mortgage_Loan_Pipeline_Analysis.xlsx)
+
+**Power BI**
+- Interactive Executive Dashboard
+- Filters and Detailed Analysis
+- Lender Performance Drill-through
+- Custom Report-Page Tooltips
+- DAX Measures and KPI Calculations
+- Project Documentation
+
+[View Power BI Project Files](Mortgage_Loan_Pipeline_Analysis/Power_BI/)
+
+[View Power BI Documentation](Mortgage_Loan_Pipeline_Analysis/Power_BI/README.md)
+
+[View Mortgage Project Overview](Mortgage_Loan_Pipeline_Analysis/README.md)
 
 ## Multi-Tool Analytics
 
-The mortgage analytics project will be extended using additional data analytics tools to provide complementary analysis, data modeling, interactive visualizations, and business intelligence reporting.
+The mortgage analytics project demonstrates complementary business analysis and reporting capabilities using Microsoft Excel and Power BI. Additional tools, including Tableau, Python, and SQL, will be incorporated into future portfolio projects.
 
 ## Dataset & Privacy
 
@@ -91,6 +117,3 @@ All datasets used in this portfolio are fictional and created specifically for p
 ## Portfolio Objective
 
 To demonstrate practical data analytics capabilities through end-to-end business analysis, analytical reporting, interactive dashboards, and actionable insights using industry-relevant tools.
-
-
-
