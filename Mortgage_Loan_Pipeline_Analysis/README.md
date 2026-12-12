@@ -70,3 +70,17 @@ Interactive Power BI reporting with KPI cards, slicers, DAX measures, custom rep
 ## Data Disclaimer
 
 This is an independent portfolio project using fictional, synthetic mortgage data. It contains no actual borrower information, confidential business records, or proprietary company data.
+
+## Dashboard Previews
+
+### Power BI – Executive Dashboard
+![Power BI Executive Dashboard](<Screenshots/Power BI-Executive_Dashboard.png>)
+
+### Power BI – Filters & Detailed Analysis
+![Power BI Filters and Detailed Analysis](<Screenshots/Power BI-Filters & Detailed Analysis.png>)
+
+### Power BI – Lender Performance Details
+![Power BI Lender Performance Details](<Screenshots/Power BI-Lender Performance Details.png>)
+
+### Excel – Executive Dashboard
+![Excel Executive Dashboard](Screenshots/Excel_Executive_Dashboard.png)
