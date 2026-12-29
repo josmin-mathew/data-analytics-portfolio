@@ -43,8 +43,10 @@ Analyze mortgage application pipeline performance, funding activity, lender volu
 - Lender Volume Analysis
 - Loan Purpose and Loan Type Analysis
 - Loan Officer Performance
-- Loan Processor Status Analysis
+- Loan Processor Workload Analysis
+- Application Status Distribution
 - Average Funding Turnaround Analysis
+- Lender Application Volume vs. Average Funding Turnaround
 
 ### Key Performance Indicators
 
@@ -77,9 +79,22 @@ Analyze mortgage application pipeline performance, funding activity, lender volu
 - Interactive slicers and filtering
 - Lender and operational performance analysis
 
+### Tableau Technical Skills Demonstrated
+
+- Interactive Tableau Public dashboard development
+- Calculated fields and KPI visualization
+- Interactive filters
+- Lender performance analysis
+- Application status distribution
+- Loan processor workload analysis
+- Funding turnaround analysis
+- Scatterplot analysis and customized tooltips
+- Tableau project documentation
+
 ### Project Deliverables
 
 **Microsoft Excel**
+
 - Interactive Executive Dashboard
 - Supporting Analytical Reports
 - Monthly Application and Funding Analysis
@@ -88,11 +103,12 @@ Analyze mortgage application pipeline performance, funding activity, lender volu
 - Lookup Function Demonstrations
 - Project Documentation
 
-[View Excel Project Files](Mortgage_Loan_Pipeline_Analysis/Excel/)
+[View Excel Project Files](https://github.com/josmin-mathew/data-analytics-portfolio/tree/main/Mortgage_Loan_Pipeline_Analysis/Excel)
 
-[View Excel Workbook](Mortgage_Loan_Pipeline_Analysis/Excel/Mortgage_Loan_Pipeline_Analysis.xlsx)
+[View Excel Workbook](https://github.com/josmin-mathew/data-analytics-portfolio/blob/main/Mortgage_Loan_Pipeline_Analysis/Excel/Mortgage_Loan_Pipeline_Analysis.xlsx)
 
 **Power BI**
+
 - Interactive Executive Dashboard
 - Filters and Detailed Analysis
 - Lender Performance Drill-through
@@ -100,15 +116,31 @@ Analyze mortgage application pipeline performance, funding activity, lender volu
 - DAX Measures and KPI Calculations
 - Project Documentation
 
-[View Power BI Project Files](Mortgage_Loan_Pipeline_Analysis/Power_BI/)
+[View Power BI Project Files](https://github.com/josmin-mathew/data-analytics-portfolio/tree/main/Mortgage_Loan_Pipeline_Analysis/Power_BI)
 
-[View Power BI Documentation](Mortgage_Loan_Pipeline_Analysis/Power_BI/README.md)
+[View Power BI Documentation](https://github.com/josmin-mathew/data-analytics-portfolio/blob/main/Mortgage_Loan_Pipeline_Analysis/Power_BI/README.md)
 
-[View Mortgage Project Overview](Mortgage_Loan_Pipeline_Analysis/README.md)
+**Tableau**
+
+- Interactive Executive Dashboard
+- Application Status and Operational Analysis
+- Lender Application Volume vs. Average Funding Turnaround Scatterplot
+- Interactive Tableau Public Dashboard
+- Project Documentation
+
+[View Interactive Tableau Public Dashboard](https://public.tableau.com/app/profile/josmin.mathew/viz/MortgageLoanPipelineAnalysis/ExecutiveDashboard)
+
+[View Tableau Project Files](https://github.com/josmin-mathew/data-analytics-portfolio/tree/main/Mortgage_Loan_Pipeline_Analysis/Tableau)
+
+[View Tableau Screenshots](https://github.com/josmin-mathew/data-analytics-portfolio/tree/main/Mortgage_Loan_Pipeline_Analysis/Screenshots)
+
+[View Complete Mortgage Project Documentation](https://github.com/josmin-mathew/data-analytics-portfolio/blob/main/Mortgage_Loan_Pipeline_Analysis/README.md)
 
 ## Multi-Tool Analytics
 
-The mortgage analytics project demonstrates complementary business analysis and reporting capabilities using Microsoft Excel and Power BI. Additional tools, including Tableau, Python, and SQL, will be incorporated into future portfolio projects.
+This mortgage analytics project demonstrates end-to-end business analysis and interactive reporting using Microsoft Excel, Power BI, and Tableau. These tools provide complementary approaches to data preparation, KPI development, visualization, and operational performance analysis.
+
+Python and SQL are additional technologies in my data analytics toolkit and will be extended through future portfolio projects.
 
 ## Dataset & Privacy
 
